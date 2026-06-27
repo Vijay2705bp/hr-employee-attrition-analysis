@@ -3,6 +3,10 @@
 ## Overview
 End-to-end HR analytics project on IBM's Employee Attrition dataset (1,470 employees), built entirely in Excel. The workbook covers the full pipeline — raw data, cleaning, feature engineering, pivot table analysis, and an interactive dashboard — to identify the key drivers of employee attrition and flag high-risk employee segments.
 
+## Dashboard Preview
+
+![Dashboard Screenshot](dashboard/dashboard.png)
+
 ## Objective
 HR leadership wants to understand **why employees leave** and **who is most at risk**, so retention efforts can be targeted instead of company-wide. This project analyzes attrition patterns across department, role, age, tenure, income, satisfaction, and work-life balance to answer that.
 
@@ -60,7 +64,9 @@ Created several derived fields on top of the raw attributes to enable segment-le
 Microsoft Excel — Pivot Tables, Pivot Charts, Slicers, Helper Columns / Calculated Fields, Conditional Formatting, Dashboard Design
 
 ## Files
-- `IBM-HR-Employee-Attrition.csv` — full workbook (raw data, cleaning, pivot tables, dashboard)
+- `dataset/IBM-HR-Employee-Attrition.csv` — raw and cleaned employee attrition data with pivot tables, charts, and dashboard
+- `data/` — Raw Data of Excel workbook
+- `dashboard/dashboard.png` — dashboard screenshot for quick preview
 
 ## How to Use
 1. Open the workbook and start on the `Dashboard` sheet for the high-level view.
