@@ -60,7 +60,7 @@ Created several derived fields on top of the raw attributes to enable segment-le
 Microsoft Excel — Pivot Tables, Pivot Charts, Slicers, Helper Columns / Calculated Fields, Conditional Formatting, Dashboard Design
 
 ## Files
-- `IBM-HR-Employee-Attrition.xlsx` — full workbook (raw data, cleaning, pivot tables, dashboard)
+- `IBM-HR-Employee-Attrition.csv` — full workbook (raw data, cleaning, pivot tables, dashboard)
 
 ## How to Use
 1. Open the workbook and start on the `Dashboard` sheet for the high-level view.
